@@ -4,7 +4,8 @@
 // @version      2.0.0
 // @author       jdysya (增强: Claude)
 // @description  支持普通页面和分享页面推送到aria2，支持弹窗内浏览子目录
-// @license      MIT
+// @license      MIT AND LicenseRef-MITNC-1.0
+// Upstream: jdysya/pikpakHelpr-plus (MIT). LopoaySyen modifications: https://github.com/LopoaySyen/pikpakHelpr-plus-26/blob/main/LICENSE
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=mypikpak.com
 // @match        https://mypikpak.com/*
 // @require      https://cdn.jsdelivr.net/npm/vue@3.4.37/dist/vue.global.prod.js
